@@ -10,7 +10,7 @@
 
 Software Engineer with 5 years of experience building systems with Python and deploying and managing infrastructure on AWS.
 
-Currently expanding my expertise in DevOps, cloud infrastructure, and AI while continuing to build reliable backend systems.
+Currently expanding my expertise in DevOps, cloud infrastructure, and AI while continuing to build reliable  systems.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
