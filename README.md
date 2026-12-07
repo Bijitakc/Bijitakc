@@ -8,7 +8,7 @@
 
 <h2> 👩‍💻 About Me </h2>
 
-Backend Engineer with 5 years of experience building systems with Python and deploying and managing infrastructure on AWS.
+Software Engineer with 5 years of experience building systems with Python and deploying and managing infrastructure on AWS.
 
 Currently expanding my expertise in DevOps, cloud infrastructure, and AI while continuing to build reliable backend systems.
 
