@@ -44,6 +44,7 @@ Currently expanding my expertise in DevOps, cloud infrastructure, and AI while c
 <h2> 📝 Technical Writing </h2> 
 
 <b> Cloud, Infrastructure, AI & Backend </b>
+- [Why I Switched from SSH to AWS Systems Manager for EC2 Access.](https://medium.com/aws-in-plain-english/why-i-switched-from-ssh-to-aws-systems-manager-for-ec2-access-1d05ed77f406)
 - [I Added Terraform to My Flask App. Here’s What I Learned.](https://medium.com/@bijitakc/i-added-terraform-to-my-flask-app-heres-what-i-learned-234618c09af4)
 - [Running GitHub Actions Locally](https://medium.com/code-like-a-girl/running-github-actions-locally-b9c2936f4820)
 - [I Added Kubernetes to My Flask App. Here’s What I Learned](https://medium.com/@bijitakc/i-added-kubernetes-to-my-flask-app-heres-what-i-learned-81b1ef4d2341)
