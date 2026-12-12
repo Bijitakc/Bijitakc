@@ -60,6 +60,7 @@ Currently expanding my expertise in DevOps, cloud infrastructure, and AI while c
 - [How to import a serializer from a variable in DRF?](https://blog.ldtalentwork.com/2022/02/17/how-to-import-a-serializer-from-a-variable-in-drf/)
 
 <b> Systems & Troubleshooting </b>
+- [Mounting docker.sock Can Give a Container the Keys to Your Host.](https://medium.com/devsecops-community/mounting-docker-sock-can-give-a-container-the-keys-to-your-host-d3814a027c0c)
 - [How to fix the Ubuntu black screen issue in Virtualbox?](https://blog.ldtalentwork.com/2022/02/28/how-to-fix-the-ubuntu-black-screen-issue-in-virtualbox/)
 
 <br>
